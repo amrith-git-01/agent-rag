@@ -5,7 +5,7 @@ import { WorkingPageIllustration } from "./WorkingPageIllustration";
 export function LoginSplit() {
   return (
     <main className="login-split">
-      <section className="login-split__visual flex flex-col justify-center gap-8 px-10 py-12 md:px-16">
+      <section className="login-split__visual flex flex-col-reverse md:flex-col justify-center gap-8 px-10 py-12 md:px-16">
         <div>
           <h1 className="text-4xl font-semibold tracking-[-0.03em]">
             agent-rag
